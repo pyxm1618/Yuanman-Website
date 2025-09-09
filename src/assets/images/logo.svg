@@ -1,0 +1,28 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="50%" style="stop-color:#6c5ce7"/>
+      <stop offset="100%" style="stop-color:#00ff88"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Main circle representing "元" (origin) -->
+  <circle cx="16" cy="16" r="14" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+  
+  <!-- Inner elements representing technology and infinity -->
+  <path d="M8 16 L16 8 L24 16 L16 24 Z" fill="none" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.8"/>
+  
+  <!-- AI/Tech dots -->
+  <circle cx="12" cy="12" r="1.5" fill="#00ff88" opacity="0.9"/>
+  <circle cx="20" cy="12" r="1.5" fill="#00d4ff" opacity="0.9"/>
+  <circle cx="16" cy="20" r="1.5" fill="#6c5ce7" opacity="0.9"/>
+  
+  <!-- Central core -->
+  <circle cx="16" cy="16" r="2" fill="url(#logoGradient)" opacity="0.7"/>
+  
+  <!-- Connecting lines (representing network/connectivity) -->
+  <line x1="12" y1="12" x2="16" y2="16" stroke="#00ff88" stroke-width="1" opacity="0.6"/>
+  <line x1="20" y1="12" x2="16" y2="16" stroke="#00d4ff" stroke-width="1" opacity="0.6"/>
+  <line x1="16" y1="20" x2="16" y2="16" stroke="#6c5ce7" stroke-width="1" opacity="0.6"/>
+</svg>

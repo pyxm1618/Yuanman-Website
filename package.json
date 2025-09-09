@@ -1,0 +1,43 @@
+{
+  "name": "yuanman-tech-website",
+  "version": "1.0.0",
+  "description": "元漫科技官网 - 用AI重塑未来，探索无限可能",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "start": "npx serve .",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Ready for static hosting deployment'",
+    "lint:css": "stylelint 'src/assets/css/*.css'",
+    "lint:js": "eslint 'src/assets/js/*.js'"
+  },
+  "keywords": [
+    "元漫科技",
+    "AI",
+    "人工智能",
+    "官网",
+    "企业网站",
+    "科技公司"
+  ],
+  "author": "元漫科技 <xiaogailv@yuanmankeji.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/yuanmantech/website",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuanmantech/website.git"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1",
+    "eslint": "^8.55.0",
+    "stylelint": "^15.11.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie < 11"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
