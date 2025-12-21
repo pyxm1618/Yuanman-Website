@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "npx serve . -p 3000",
     "start": "npx serve .",
-    "build": "echo 'No build process needed for static site'",
+    "build": "mkdir -p public && cp -R src favicon.ico index.html public/",
     "deploy": "echo 'Ready for static hosting deployment'",
     "lint:css": "stylelint 'src/assets/css/*.css'",
     "lint:js": "eslint 'src/assets/js/*.js'"
